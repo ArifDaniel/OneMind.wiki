@@ -1,3 +1,4 @@
+Chapter 1 is a prologue 2.0 before game actually start
 bold texts (*) mean action or Terza is talking
 ``` mean narrator is talking
 ` mean system is talking
